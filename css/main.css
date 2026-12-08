@@ -174,13 +174,13 @@ a:focus-visible {
 /* Home: links, one per line */
 
 .connect {
-  margin-top: 64px;
+  margin-top: 28px;
 }
 
 .connect-lead {
   font-size: 21px;
   line-height: 1.62;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .links-list {
@@ -499,12 +499,12 @@ pre code {
   }
 
   .connect {
-    margin-top: 48px;
+    margin-top: 24px;
   }
 
   .connect-lead {
     font-size: 19px;
-    margin-bottom: 20px;
+    margin-bottom: 24px;
   }
 
   .links-list {
