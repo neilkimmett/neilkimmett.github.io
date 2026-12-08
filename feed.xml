@@ -16,7 +16,7 @@
         <description>{{ post.content | xml_escape }}</description>
         <pubDate>{{ post.date | date: "%a, %d %b %Y %H:%M:%S %z" }}</pubDate>
         <link>{{ site.url }}{{ post.url }}</link>
-        <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+        <guid isPermaLink="false">http://www.kimmett.me{{ post.url }}</guid>{% comment %} The old address, so readers don't see every post again after the move to kimme.tt. {% endcomment %}
       </item>
     {% endfor %}
   </channel>
