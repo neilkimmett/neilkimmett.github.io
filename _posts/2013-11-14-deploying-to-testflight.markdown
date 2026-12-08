@@ -133,7 +133,7 @@ fi
 
 {% endhighlight %}
 
-Hope this helps you get betas of your app out there quicker and I'd love to hear any suggestions for improvements. Find me at [@neilkimmett](http://www.twitter.com/neilkimmett) or email me at [neil@kimmett.me](mailto:neil@kimmett.me).
+Hope this helps you get betas of your app out there quicker and I'd love to hear any suggestions for improvements. Find me at [@neilkimmett](http://www.twitter.com/neilkimmett) or email me at [neil@kimme.tt](mailto:neil@kimme.tt).
 
 ## Update
 
