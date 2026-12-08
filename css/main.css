@@ -124,15 +124,15 @@ a:focus-visible {
   width: 100%;
   max-width: var(--col-width);
   margin: 0 auto;
-  padding: 136px 0 180px;
+  padding: 88px 0 180px;
 }
 
 .hero-name {
-  font-size: 32px;
-  line-height: 1.25;
+  font-size: 42px;
+  line-height: 1.2;
   font-weight: 400;
-  letter-spacing: -0.4px;
-  margin-bottom: 44px;
+  letter-spacing: -0.6px;
+  margin-bottom: 64px;
   opacity: 0;
   transform: translateY(8px);
   animation: riseIn 600ms ease-out 180ms forwards;
@@ -174,7 +174,13 @@ a:focus-visible {
 /* Home: links, one per line */
 
 .connect {
-  margin-top: 88px;
+  margin-top: 64px;
+}
+
+.connect-lead {
+  font-size: 21px;
+  line-height: 1.62;
+  margin-bottom: 24px;
 }
 
 .links-list {
@@ -262,7 +268,7 @@ a:focus-visible {
 }
 
 .hero-name + .date {
-  margin: -32px 0 44px;
+  margin: -50px 0 64px;
 }
 
 .posts iframe {
@@ -472,16 +478,16 @@ pre code {
   }
 
   .notebook {
-    padding: 76px 24px 120px;
+    padding: 48px 24px 120px;
   }
 
   .hero-name {
-    font-size: 28px;
-    margin-bottom: 32px;
+    font-size: 34px;
+    margin-bottom: 44px;
   }
 
   .hero-name + .date {
-    margin: -24px 0 32px;
+    margin: -34px 0 44px;
   }
 
   .bio p,
@@ -493,7 +499,12 @@ pre code {
   }
 
   .connect {
-    margin-top: 64px;
+    margin-top: 48px;
+  }
+
+  .connect-lead {
+    font-size: 19px;
+    margin-bottom: 20px;
   }
 
   .links-list {
